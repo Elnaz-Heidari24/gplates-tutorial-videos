@@ -1,0 +1,59 @@
+## 1
+در این آموزش، رنگ عارضه‌ها و گزینه‌های پرکردن را در GPlates تغییر می‌دهیم. [PAUSE 1s]
+
+## 2
+فایل‌های این تمرین را می‌توانید با دکمه «دانلود فایل‌های تمرین» در زیر ویدیو دانلود کنید. [PAUSE 1s]
+
+## 3
+تمرین اول: تغییر رنگ عارضه‌ها. [PAUSE 1s]
+
+## 4
+به File و سپس Open Feature Collection بروید. کلید Ctrl را نگه دارید، فایل خطوط ساحلی و فایل پشته‌ها را انتخاب کنید و روی Open کلیک کنید. آن‌ها بر اساس Plate ID رنگ شده‌اند. [PAUSE 3s]
+
+## 5
+به Features و سپس Manage Colouring بروید. در Select Layer، گزینه All را انتخاب کنید. Single Colour و سپس Blue را انتخاب کنید و Close را بزنید. همه چیز آبی می‌شود. [PAUSE 2s]
+
+## 6
+دوباره Manage Colouring را باز کنید. در Select Layer، فایل پشته‌ها را انتخاب کنید. Single Colour و سپس White را انتخاب کنید و Close را بزنید. اکنون پشته‌ها سفید و خطوط ساحلی آبی هستند. [PAUSE 2s]
+
+## 7
+همچنین می‌توانید گزینه‌های دیگر مانند Plate ID بر اساس منطقه، Feature Type یا Feature Age را امتحان کنید. [PAUSE 3s]
+
+## 8
+به File و سپس Manage Feature Collections بروید، برای هر دو فایل روی Unload کلیک کنید و Close را بزنید. [PAUSE 2s]
+
+## 9
+تمرین دوم: رنگ پرکردن برای هندسه‌های بازسازی‌شده. [PAUSE 1s]
+
+## 10
+فایل چندضلعی‌های ثابت را با Open Feature Collection باز کنید. چندضلعی‌ها بر اساس Plate ID رنگ شده‌اند. [PAUSE 3s]
+
+## 11
+در پنجره Layers، با کلیک روی مثلث کوچک لایه چندضلعی‌های ثابت، آن را باز کنید. [PAUSE 2s]
+
+## 12
+در بخش Reconstruction Options، گزینه Fill polygons را تیک بزنید. اکنون داخل چندضلعی‌ها با رنگ Plate ID پر می‌شود. [PAUSE 2s]
+
+## 13
+Fill opacity را روی 0.5 و Fill intensity را روی 0.5 بگذارید. رنگ پرکردن روشن‌تر و نیمه‌شفاف می‌شود. [PAUSE 2s]
+
+## 14
+هر دو مقدار را به 1 برگردانید. سپس در Manage Colouring، لایه چندضلعی‌های ثابت را انتخاب کنید، FeatureAge و بعد Default را انتخاب کنید و Close را بزنید. اکنون رنگ پرکردن بر اساس سن است. [PAUSE 3s]
+
+## 15
+اکنون فایل شبکه‌های دگرشکل را باز کنید. در پنجره Layers، تیک چندضلعی‌های ثابت و لایه بنفش Resolved Topological Geometries را بردارید. [PAUSE 3s]
+
+## 16
+لایه سبز Reconstructed Geometries این فایل را باز کنید و Fill polylines را تیک بزنید. داخل هر چندخطی با رنگ Plate ID آن پر می‌شود. [PAUSE 2s]
+
+## 17
+تمرین سوم: رنگ پرکردن برای هندسه‌های توپولوژیک حل‌شده. [PAUSE 1s]
+
+## 18
+تیک لایه Reconstructed Geometries را بردارید. لایه بنفش Resolved Topological Geometries را تیک بزنید و باز کنید و Fill polygons را تیک بزنید. [PAUSE 2s]
+
+## 19
+در Manage Colouring، فایل شبکه‌های دگرشکل را انتخاب کنید، PlateId و سپس Region را انتخاب کنید و Close را بزنید. هر صفحه با رنگ منطقه خود پر می‌شود. [PAUSE 3s]
+
+## 20
+تمام شد. ممنون از همراهی شما.

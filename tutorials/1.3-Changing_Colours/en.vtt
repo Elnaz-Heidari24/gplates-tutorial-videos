@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.877 --> 00:00:06.961
+In this tutorial, we will change feature colours and fill options in GPlates.
+
+00:00:07.061 --> 00:00:15.113
+You can download the files for this exercise using the Download exercise files button below the video.
+
+00:00:15.213 --> 00:00:18.921
+Exercise 1: changing feature colours.
+
+00:00:19.021 --> 00:00:33.081
+Go to File, then Open Feature Collection. Hold Ctrl, select the coastlines file and the ridges file, and click Open. They are coloured by Plate ID.
+
+00:00:33.181 --> 00:00:44.921
+Go to Features, then Manage Colouring. In Select Layer, choose All. Choose Single Colour, select Blue, and click Close. Everything turns blue.
+
+00:00:45.021 --> 00:00:59.257
+Open Manage Colouring again. In Select Layer, choose the ridges file. Choose Single Colour, select White, and click Close. Now the ridges are white and the coastlines stay blue.
+
+00:00:59.357 --> 00:01:08.953
+You can also try other options, such as Plate ID by region, Feature Type, or Feature Age.
+
+00:01:09.053 --> 00:01:17.121
+Open File, then Manage Feature Collections, click Unload for both files, and click Close.
+
+00:01:17.221 --> 00:01:22.225
+Exercise 2: fill colours for reconstructed geometries.
+
+00:01:22.325 --> 00:01:32.569
+Open the static polygons file with Open Feature Collection. The polygons are coloured by Plate ID.
+
+00:01:32.669 --> 00:01:40.257
+In the Layers window, expand the static polygons layer by clicking its small triangle.
+
+00:01:40.357 --> 00:01:49.961
+Under Reconstruction Options, tick Fill polygons. The polygons are now filled with their Plate ID colours.
+
+00:01:50.061 --> 00:02:01.297
+Set Fill opacity to 0.5 and Fill intensity to 0.5. The fill becomes lighter and semi-transparent.
+
+00:02:01.397 --> 00:02:16.825
+Set both values back to 1. Then in Manage Colouring, select the static polygons layer, choose FeatureAge, then Default, and click Close. The fill is now coloured by age.
+
+00:02:16.925 --> 00:02:30.409
+Now open the deforming networks file. In the Layers window, untick the static polygons and the purple Resolved Topological Geometries layer.
+
+00:02:30.509 --> 00:02:42.537
+Expand the green Reconstructed Geometries layer of this file and tick Fill polylines. Each polyline is filled with its Plate ID colour.
+
+00:02:42.637 --> 00:02:48.505
+Exercise 3: fill colours for resolved topological geometries.
+
+00:02:48.605 --> 00:03:00.129
+Untick the Reconstructed Geometries layer. Tick and expand the purple Resolved Topological Geometries layer, and tick Fill polygons.
+
+00:03:00.229 --> 00:03:13.329
+In Manage Colouring, select the deforming networks file, choose PlateId, then Region, and click Close. Each plate is filled by its region colour.
+
+00:03:13.429 --> 00:03:19.100
+That's it. You changed feature colours and fill options in GPlates. Thanks for watching.
