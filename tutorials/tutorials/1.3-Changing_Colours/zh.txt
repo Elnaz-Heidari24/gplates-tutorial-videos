@@ -1,0 +1,59 @@
+## 1
+在本教程中，我们将在 GPlates 中更改要素颜色和填充选项。 [PAUSE 1s]
+
+## 2
+你可以点击视频下方的“下载练习文件”按钮，下载本练习所需的文件。 [PAUSE 1s]
+
+## 3
+练习一：更改要素颜色。 [PAUSE 1s]
+
+## 4
+选择 File，再选择 Open Feature Collection。按住 Ctrl，选择海岸线文件和洋中脊文件，然后点击 Open。它们按 Plate ID 着色。 [PAUSE 3s]
+
+## 5
+选择 Features，再选择 Manage Colouring。在 Select Layer 中选择 All。选择 Single Colour 和 Blue，然后点击 Close。所有要素都变成蓝色。 [PAUSE 2s]
+
+## 6
+再次打开 Manage Colouring。在 Select Layer 中选择洋中脊文件。选择 Single Colour 和 White，然后点击 Close。现在洋中脊为白色，海岸线仍为蓝色。 [PAUSE 2s]
+
+## 7
+你也可以尝试其他选项，例如按区域的 Plate ID、Feature Type 或 Feature Age。 [PAUSE 3s]
+
+## 8
+选择 File，再选择 Manage Feature Collections，对两个文件点击 Unload，然后点击 Close。 [PAUSE 2s]
+
+## 9
+练习二：重建几何体的填充颜色。 [PAUSE 1s]
+
+## 10
+用 Open Feature Collection 打开静态多边形文件。多边形按 Plate ID 着色。 [PAUSE 3s]
+
+## 11
+在 Layers 窗口中，点击静态多边形图层的小三角形将其展开。 [PAUSE 2s]
+
+## 12
+在 Reconstruction Options 下勾选 Fill polygons。多边形现在以其 Plate ID 颜色填充。 [PAUSE 2s]
+
+## 13
+将 Fill opacity 设为 0.5，Fill intensity 设为 0.5。填充变浅并呈半透明。 [PAUSE 2s]
+
+## 14
+将两个值都改回 1。然后在 Manage Colouring 中选择静态多边形图层，选择 FeatureAge，再选择 Default，点击 Close。填充现在按年龄着色。 [PAUSE 3s]
+
+## 15
+现在打开变形网络文件。在 Layers 窗口中，取消勾选静态多边形和紫色的 Resolved Topological Geometries 图层。 [PAUSE 3s]
+
+## 16
+展开该文件的绿色 Reconstructed Geometries 图层，勾选 Fill polylines。每条折线都以其 Plate ID 颜色填充。 [PAUSE 2s]
+
+## 17
+练习三：解析拓扑几何体的填充颜色。 [PAUSE 1s]
+
+## 18
+取消勾选 Reconstructed Geometries 图层。勾选并展开紫色的 Resolved Topological Geometries 图层，然后勾选 Fill polygons。 [PAUSE 2s]
+
+## 19
+在 Manage Colouring 中选择变形网络文件，选择 PlateId，再选择 Region，点击 Close。每个板块按其区域颜色填充。 [PAUSE 3s]
+
+## 20
+到这里就完成了。你已经在 GPlates 中更改了要素颜色和填充选项。感谢观看。
