@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:01.347 --> 00:00:09.567
+In this tutorial, we will rotate the globe, set the camera, zoom, and change map projections in GPlates.
+
+00:00:09.667 --> 00:00:17.719
+You can download the files for this exercise using the Download exercise files button below the video.
+
+00:00:17.819 --> 00:00:21.599
+Exercise 1: manipulating the globe.
+
+00:00:21.699 --> 00:00:32.383
+Select the Drag Globe tool on the left. Click the globe, hold the mouse button and move. The arrow keys also rotate the globe.
+
+00:00:32.483 --> 00:00:41.095
+Go to File, then Open Feature Collection, select the coastlines file, and click Open.
+
+00:00:41.195 --> 00:00:52.615
+Rotate the globe so Antarctica is in the centre. This is a polar view. Then rotate it so Australia is at the top.
+
+00:00:52.715 --> 00:01:01.743
+With any other tool selected, hold Ctrl and drag to rotate the globe. Use this to centre Africa.
+
+00:01:01.843 --> 00:01:05.191
+Exercise 2: camera control.
+
+00:01:05.291 --> 00:01:14.031
+Go to View, then Camera Location, then Set Location. The Set Camera Viewpoint window opens.
+
+00:01:14.131 --> 00:01:30.807
+Enter latitude 19.433 and longitude minus 99.117, and confirm. The view centres on Mexico City.
+
+00:01:30.907 --> 00:01:46.551
+Now enter latitude 48.133 and longitude 11.583. The view shows Europe, centred near Munich.
+
+00:01:46.651 --> 00:01:52.751
+Hold Shift and drag. The globe pivots around the centre point.
+
+00:01:52.851 --> 00:02:07.367
+Set the viewpoint to latitude 0 and longitude 0, then rotate the globe. It turns like a pinwheel around the centre.
+
+00:02:07.467 --> 00:02:10.431
+Exercise 3: zooming.
+
+00:02:10.531 --> 00:02:27.639
+Set the camera location to latitude 21.3 and longitude minus 157.833. This is Honolulu in Hawaii.
+
+00:02:27.739 --> 00:02:37.599
+Use the mouse wheel to zoom in, and Ctrl drag to adjust the view, until the Big Island fills the screen.
+
+00:02:37.699 --> 00:02:46.175
+You can also use the zoom slider on the right side of the window. Drag it to the bottom to reset the zoom.
+
+00:02:46.275 --> 00:02:59.847
+To set an exact zoom, type 150 in the zoom field below the globe and press Enter. At 100 percent, the whole globe is visible.
+
+00:02:59.947 --> 00:03:03.559
+Exercise 4: map projections.
+
+00:03:03.659 --> 00:03:16.359
+Go to View, then Set Projection. Choose Mollweide, set the Central Meridian to 180, and confirm.
+
+00:03:16.459 --> 00:03:22.439
+Use the Drag Globe tool to move the map to the middle of the window.
+
+00:03:22.539 --> 00:03:33.383
+Below the globe, the View drop-down lists all projections. Try a few, then set it back to 3D Orthographic.
+
+00:03:33.483 --> 00:03:41.163
+That's it. You can now rotate, centre, zoom and project the globe in GPlates. Thanks for watching.
