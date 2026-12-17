@@ -1,0 +1,65 @@
+## 1
+在本教程中，我们将在 GPlates 中加载并保存数据，并保存和打开一个项目。 [PAUSE 1s]
+
+## 2
+你可以点击视频下方的“下载练习文件”按钮，下载本练习所需的文件。 [PAUSE 1s]
+
+## 3
+练习一：加载数据。 [PAUSE 1s]
+
+## 4
+打开 File 菜单，选择 Open Feature Collection。按住 Ctrl，选择海岸线文件和洋中脊文件，然后点击 Open。 [PAUSE 3s]
+
+## 5
+现在，海岸线和洋中脊显示在地球上。 [PAUSE 2s]
+
+## 6
+要旋转地球，请选择左侧的 Drag Globe 工具，然后点击并拖动地球。 [PAUSE 2s]
+
+## 7
+你也可以通过 File，再选择 Manage Feature Collections 来加载文件。该窗口会列出所有已加载的文件。 [PAUSE 2s]
+
+## 8
+如果看不到 Layers 窗口，请选择 Window，再选择 Show Layers。点击图层旁的眼睛图标即可隐藏或显示该图层。 [PAUSE 2s]
+
+## 9
+练习二：保存数据。 [PAUSE 1s]
+
+## 10
+打开 File，再选择 Manage Feature Collections。每个文件都有三种保存方式：Save、Save As 和 Save a Copy。 [PAUSE 2s]
+
+## 11
+Save 会覆盖原文件。Save As 以新名称保存。Save a Copy 保存一个副本，原文件仍保持加载。 [PAUSE 2s]
+
+## 12
+另外还有两个图标。Reload 会放弃未保存的更改，将文件恢复为原始版本。Unload 会将文件从图层列表中移除。 [PAUSE 2s]
+
+## 13
+对海岸线文件点击 Save As。输入新名称，例如 Global Coastlines Copy，保留 gpmlz 格式，然后点击 Save。 [PAUSE 3s]
+
+## 14
+列表中的文件名会更新。如果你编辑了某个要素，其文件在此处会变为红色，直到你保存为止。 [PAUSE 2s]
+
+## 15
+如果在有未保存更改时关闭 GPlates，程序会询问如何处理。点击 Don't Close 先保存，或点击 Discard Changes 放弃更改。 [PAUSE 2s]
+
+## 16
+练习三：保存和加载项目。 [PAUSE 1s]
+
+## 17
+选择 File，再选择 Save Project。选择一个文件夹，命名为 EarthByte Project，保留 gproj 类型，然后点击 Save。 [PAUSE 3s]
+
+## 18
+项目只保存文件路径，不保存图层顺序、可见性和颜色。 [PAUSE 2s]
+
+## 19
+关闭 GPlates 并重新打开。选择 File，再选择 Open Project，选中 EarthByte Project，然后点击 Open。海岸线和洋中脊会重新加载。 [PAUSE 3s]
+
+## 20
+你也可以通过 File，再选择 Open Recent Session 重新打开之前的会话。 [PAUSE 2s]
+
+## 21
+要清除所有数据，请打开 Manage Feature Collections，对两个文件点击 Unload，然后点击 Close。地球现在是空的。 [PAUSE 2s]
+
+## 22
+到这里就完成了。你已经加载并保存了数据，并保存和打开了一个项目。感谢观看。
