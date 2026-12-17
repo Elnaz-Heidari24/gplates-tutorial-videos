@@ -1,0 +1,65 @@
+## 1
+In this tutorial, we will load data into GPlates, save it, and save and open a project. [PAUSE 1s]
+
+## 2
+You can download the files for this exercise using the Download exercise files button below the video. [PAUSE 1s]
+
+## 3
+Exercise 1: loading data. [PAUSE 1s]
+
+## 4
+Go to File, then Open Feature Collection. Hold Ctrl, select the coastlines file and the ridges file, and click Open. [PAUSE 3s]
+
+## 5
+The coastlines and mid-ocean ridges now appear on the globe. [PAUSE 2s]
+
+## 6
+To rotate the globe, select the Drag Globe tool on the left, then click and drag the globe. [PAUSE 2s]
+
+## 7
+You can also load files from File, then Manage Feature Collections. This window lists every loaded file. [PAUSE 2s]
+
+## 8
+If the Layers window is not visible, go to Window, then Show Layers. Click the eye icon next to a layer to hide or show it. [PAUSE 2s]
+
+## 9
+Exercise 2: saving data. [PAUSE 1s]
+
+## 10
+Open File, then Manage Feature Collections. Each file has three save options: Save, Save As, and Save a Copy. [PAUSE 2s]
+
+## 11
+Save overwrites the file. Save As saves it with a new name. Save a Copy saves a copy and keeps the original loaded. [PAUSE 2s]
+
+## 12
+There are two more icons. Reload discards your unsaved changes and returns the file to its original version. Unload removes the file from the Layers list. [PAUSE 2s]
+
+## 13
+Click Save As for the coastlines file. Type a new name, for example Global Coastlines Copy, keep the gpmlz format, and click Save. [PAUSE 3s]
+
+## 14
+The file name in the list updates. If you edit a feature, its file turns red here until you save it. [PAUSE 2s]
+
+## 15
+If you close GPlates with unsaved changes, it asks what to do. Click Don't Close to save first, or Discard Changes to lose them. [PAUSE 2s]
+
+## 16
+Exercise 3: saving and loading projects. [PAUSE 1s]
+
+## 17
+Go to File, then Save Project. Choose a folder, name it EarthByte Project, keep the gproj type, and click Save. [PAUSE 3s]
+
+## 18
+A project stores only the file paths. Layer order, visibility and colours are not saved. [PAUSE 2s]
+
+## 19
+Close GPlates and open it again. Go to File, then Open Project, select EarthByte Project, and click Open. The coastlines and ridges load again. [PAUSE 3s]
+
+## 20
+You can also reopen earlier sessions from File, then Open Recent Session. [PAUSE 2s]
+
+## 21
+To clear everything, open Manage Feature Collections, click Unload for both files, and click Close. The globe is now empty. [PAUSE 2s]
+
+## 22
+That's it. You loaded and saved data, and saved and opened a project. Thanks for watching.
