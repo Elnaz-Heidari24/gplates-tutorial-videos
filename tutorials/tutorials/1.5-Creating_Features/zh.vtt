@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:12.156
+在本教程中，我们将在 GPlates 中导入栅格、数字化新要素、导出其坐标，并通过裁切分配 plate ID。
+
+00:00:12.256 --> 00:00:20.308
+你可以点击视频下方的“下载练习文件”按钮，下载本练习所需的文件。
+
+00:00:20.408 --> 00:00:24.428
+练习一：导入全球栅格。
+
+00:00:24.528 --> 00:00:40.716
+依次选择 File、Import 和 Import Raster。选择 Gravity World，然后依次点击 Open、Next、Next 和 Finish。全球图像默认会以正确范围加载。
+
+00:00:40.816 --> 00:00:52.692
+选择 File，再选择 Open Feature Collection，打开海岸线文件。海岸线现在叠加在重力栅格上。
+
+00:00:52.792 --> 00:01:00.596
+海岸线反映的是现今海平面，因此并不总是与大陆地壳边缘一致。
+
+00:01:00.696 --> 00:01:04.740
+练习二：数字化折线。
+
+00:01:04.840 --> 00:01:17.124
+将地球旋转到南美洲。选择 Features，再选择 Manage Colouring，选中海岸线图层，将 Single Colour 设为 Black。
+
+00:01:17.224 --> 00:01:26.156
+在重力图像中，俯冲带表现为沿边缘分布的一对白色和深红色条带。
+
+00:01:26.256 --> 00:01:42.572
+左侧的数字化工具有 Digitise New Polyline Geometry、Digitise New Multi-point Geometry 和 Digitise New Polygon Geometry。我们使用折线工具。
+
+00:01:42.672 --> 00:01:56.292
+选择 Digitise New Polyline Geometry，沿南美洲西缘的深红色条带点击添加点。
+
+00:01:56.392 --> 00:02:02.852
+每个点的坐标会显示在右侧的 New Geometry 表中。
+
+00:02:02.952 --> 00:02:17.012
+要编辑线条，请使用左侧的顶点工具。Move Vertex 用于拖动点，Insert Vertex 在线上添加点，Delete Vertex 删除点。
+
+00:02:17.112 --> 00:02:26.668
+将鼠标悬停在某个点上，其坐标会在表中高亮显示。表格下方的 Clear 按钮会删除整条线。
+
+00:02:26.768 --> 00:02:37.068
+对线条满意后，再次选择 Digitise New Polyline Geometry，点击表格下方的 Export Coordinates。
+
+00:02:37.168 --> 00:02:53.852
+将 Format 设为 Generic Mapping Tools，坐标顺序设为 Longitude、Latitude，勾选 Include additional terminating points，将 Export To 设为 File，然后点击 Export。
+
+00:02:53.952 --> 00:03:07.364
+选择文件夹和名称，点击 Save。用 Notepad 打开该文件，它是一列经度和纬度，以大于号结尾。
+
+00:03:07.464 --> 00:03:14.740
+回到 GPlates，点击 Create Feature。选择 Subduction Zone，然后点击 Next。
+
+00:03:14.840 --> 00:03:34.164
+保留 Centre line。将 plate ID 设为 201（南美洲），开始时间设为 300 Ma，结束时间勾选 Distant Future。命名为 South America SZ，然后点击两次 Next。
+
+00:03:34.264 --> 00:03:39.620
+选择 Create a new Feature Collection，然后点击 Create。
+
+00:03:39.720 --> 00:03:55.644
+打开 Manage Feature Collections，新集合以黄色高亮显示。点击 Save As，命名为 South America Features，保留 gpml 格式，然后点击 Save。
+
+00:03:55.744 --> 00:04:05.924
+选择 Choose Feature 工具并点击俯冲带。其属性显示你输入的名称、plate ID 和时间。
+
+00:04:06.024 --> 00:04:15.236
+在 Manage Feature Collections 中点击 Open File，选择旋转文件，然后点击 Open。
+
+00:04:15.336 --> 00:04:28.276
+将时间滑块向过去移动，或使用动画控件。俯冲带始终附着在南美洲上。
+
+00:04:28.376 --> 00:04:31.556
+练习三：裁切分配。
+
+00:04:31.656 --> 00:04:41.956
+将时间设回 0。在 Layers 窗口中，用眼睛图标隐藏重力栅格和 South America Features。
+
+00:04:42.056 --> 00:04:52.876
+打开火山文件。火山显示为黄色。用 Choose Feature 点击其中一个，它还没有 plate ID。
+
+00:04:52.976 --> 00:05:01.636
+在 Manage Feature Collections 中点击 Open File，打开静态多边形文件。
+
+00:05:01.736 --> 00:05:09.828
+选择 Features，再选择 Assign Plate IDs。勾选静态多边形文件，点击 Next。
+
+00:05:09.928 --> 00:05:14.636
+选择火山文件，点击 Next。
+
+00:05:14.736 --> 00:05:28.812
+将 Reconstruction Time 设为 Present Day。在 Feature Partitioning 中选择裁切方式。只勾选 Reconstruction plate id，然后点击 Apply。
+
+00:05:28.912 --> 00:05:38.076
+火山现在呈现所在板块的颜色。将时间向过去移动，它们会随板块一起移动。
+
+00:05:38.176 --> 00:05:48.380
+右下角的红色保存图标提醒你保存。在 Manage Feature Collections 中保存火山文件。
+
+00:05:48.480 --> 00:05:52.188
+附录：导入区域栅格。
+
+00:05:52.288 --> 00:06:01.860
+依次选择 File、Import 和 Import Raster，选择 Gravity AUS，点击 Open，再点击 Next。
+
+00:06:01.960 --> 00:06:18.828
+该栅格不是全球范围。设置范围：上 0、下负 60、左 100、右 180。然后点击 Next 和 Finish。
+
+00:06:18.928 --> 00:06:25.436
+重力数据现在正确地位于澳大利亚地区上方。
+
+00:06:25.536 --> 00:06:43.033
+最后，为了让澳大利亚重力栅格随其板块一起运动，在 Layers 窗口中点击该图层旁边的小三角形。在 Inputs 部分添加 static polygons 图层。现在栅格会随板块一起运动。

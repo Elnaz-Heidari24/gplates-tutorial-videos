@@ -1,0 +1,113 @@
+## 1
+In this tutorial, we will import a raster, digitise a new feature, export its coordinates, and assign plate IDs by cookie cutting in GPlates. [PAUSE 1s]
+
+## 2
+You can download the files for this exercise using the Download exercise files button below the video. [PAUSE 1s]
+
+## 3
+Exercise 1: importing a global raster. [PAUSE 1s]
+
+## 4
+Go to File, then Import, then Import Raster. Select Gravity World, then click Open, Next, Next, and Finish. A global image loads at the correct extent by default. [PAUSE 4s]
+
+## 5
+Go to File, then Open Feature Collection, and open the coastlines file. The coastlines now sit on top of the gravity raster. [PAUSE 3s]
+
+## 6
+Coastlines follow present sea level, so they do not always match the edge of continental crust. [PAUSE 2s]
+
+## 7
+Exercise 2: digitising a polyline. [PAUSE 1s]
+
+## 8
+Rotate the globe to South America. Go to Features, then Manage Colouring, select the coastlines layer, and set Single Colour to Black. [PAUSE 3s]
+
+## 9
+In the gravity image, a subduction zone shows as a pair of white and dark red bands along the margin. [PAUSE 2s]
+
+## 10
+On the left, the digitisation tools are Digitise New Polyline Geometry, Digitise New Multi-point Geometry, and Digitise New Polygon Geometry. We will use the polyline tool. [PAUSE 3s]
+
+## 11
+Select Digitise New Polyline Geometry, and click along the western margin of South America, on the dark red band, to add points. [PAUSE 4s]
+
+## 12
+The coordinates of each point appear in the New Geometry table on the right. [PAUSE 2s]
+
+## 13
+To edit the line, use the vertex tools on the left. Move Vertex drags a point. Insert Vertex adds a point on the line. Delete Vertex removes a point. [PAUSE 3s]
+
+## 14
+Hover over a point, and its coordinates highlight in the table. The Clear button below the table deletes the whole line. [PAUSE 2s]
+
+## 15
+When you are happy with the line, select Digitise New Polyline Geometry again, and click Export Coordinates below the table. [PAUSE 2s]
+
+## 16
+Set Format to Generic Mapping Tools, coordinate order to Longitude, Latitude, tick Include additional terminating points, set Export To to File, and click Export. [PAUSE 5s]
+
+## 17
+Choose a folder and a name, and click Save. Open the file in Notepad. It is a list of longitudes and latitudes, ending with a greater-than sign. [PAUSE 3s]
+
+## 18
+Back in GPlates, click Create Feature. Choose Subduction Zone, and click Next. [PAUSE 2s]
+
+## 19
+Keep Centre line. Set the plate ID to 201, South America, the begin time to 300 Ma, and tick Distant Future for the end. Name it South America SZ, and click Next twice. [PAUSE 5s]
+
+## 20
+Select Create a new Feature Collection, and click Create. [PAUSE 2s]
+
+## 21
+Open Manage Feature Collections. The new collection is highlighted in yellow. Click Save As, name it South America Features, keep the gpml format, and click Save. [PAUSE 4s]
+
+## 22
+Select the Choose Feature tool and click the subduction zone. Its properties show the name, plate ID and times you entered. [PAUSE 2s]
+
+## 23
+In Manage Feature Collections, click Open File, select the rotation file, and click Open. [PAUSE 3s]
+
+## 24
+Move the time slider back, or use the animation controls. The subduction zone stays attached to South America. [PAUSE 5s]
+
+## 25
+Exercise 3: cookie cutting. [PAUSE 1s]
+
+## 26
+Set the time back to 0. In the Layers window, hide the gravity raster and South America Features with the eye icon. [PAUSE 2s]
+
+## 27
+Open the volcanoes file. The volcanoes are yellow. Click one with Choose Feature. It has no plate ID yet. [PAUSE 3s]
+
+## 28
+In Manage Feature Collections, click Open File, and open the static polygons file. [PAUSE 3s]
+
+## 29
+Go to Features, then Assign Plate IDs. Tick the static polygons file, and click Next. [PAUSE 2s]
+
+## 30
+Select the volcanoes file, and click Next. [PAUSE 2s]
+
+## 31
+Set Reconstruction Time to Present Day. Under Feature Partitioning, choose cookie cutting. Tick only Reconstruction plate id, and click Apply. [PAUSE 4s]
+
+## 32
+The volcanoes now take the colours of their plates. Move the time back, and they move with their plates. [PAUSE 3s]
+
+## 33
+The red save icon at the bottom right reminds you to save. Save the volcanoes file in Manage Feature Collections. [PAUSE 2s]
+
+## 34
+Appendix: importing a regional raster. [PAUSE 1s]
+
+## 35
+Go to File, then Import, then Import Raster, select Gravity AUS, click Open, then Next. [PAUSE 3s]
+
+## 36
+This raster is not global. Set the extent: top 0, bottom minus 60, left 100, and right 180. Then click Next and Finish. [PAUSE 6s]
+
+## 37
+The gravity data now sits correctly over the Australian region. [PAUSE 2s]
+
+## 38
+Finally, to make the Australian gravity raster move with its plate, click the small triangle next to its layer in the Layers window. Under Inputs, add the static polygons layer. Now the raster moves with the plates.
