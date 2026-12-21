@@ -1,0 +1,92 @@
+[
+ {
+  "id": "1.1-Loading_and_Saving_Data",
+  "number": "1.1",
+  "title": {
+   "en": "1.1: Loading and Saving Data",
+   "fa": "1.1: بارگذاری و ذخیره داده‌ها",
+   "ru": "1.1: Загрузка и сохранение данных",
+   "zh": "1.1：加载和保存数据"
+  },
+  "languages": [
+   "en",
+   "fa",
+   "ru",
+   "zh"
+  ],
+  "duration": 199.4,
+  "data": "https://github.com/Elnaz-Heidari24/gplates-tutorial-videos/releases/download/1.1-Data/1.1-Loading_and_Saving_Data-Data.zip"
+ },
+ {
+  "id": "1.2-Controlling_the_View",
+  "number": "1.2",
+  "title": {
+   "en": "1.2: Controlling the View",
+   "fa": "1.2: کنترل نما",
+   "ru": "1.2: Управление видом",
+   "zh": "1.2：控制视图"
+  },
+  "languages": [
+   "en",
+   "fa",
+   "ru",
+   "zh"
+  ],
+  "duration": 220.7,
+  "data": "https://github.com/Elnaz-Heidari24/gplates-tutorial-videos/releases/download/1.2-Data/1.2-Controlling_the_View-data.zip"
+ },
+ {
+  "id": "1.3-Changing_Colours",
+  "number": "1.3",
+  "title": {
+   "en": "1.3: Changing Colours",
+   "fa": "1.3: تغییر رنگ‌ها",
+   "ru": "1.3: Изменение цветов",
+   "zh": "1.3：更改颜色"
+  },
+  "languages": [
+   "en",
+   "fa",
+   "ru",
+   "zh"
+  ],
+  "duration": 199.2,
+  "data": "https://github.com/Elnaz-Heidari24/gplates-tutorial-videos/releases/download/1.3-Data/1.3-Changing_Colours-Data.zip"
+ },
+ {
+  "id": "1.5-Creating_Features",
+  "number": "1.5",
+  "title": {
+   "en": "1.5: Creating Features",
+   "fa": "1.5: ساختن عارضه‌ها",
+   "ru": "1.5: Создание объектов",
+   "zh": "1.5：创建要素"
+  },
+  "languages": [
+   "en",
+   "fa",
+   "ru",
+   "zh"
+  ],
+  "duration": 403.1,
+  "data": "https://github.com/Elnaz-Heidari24/gplates-tutorial-videos/releases/download/1.5-Data/1.5-Creating_Features-Data.zip"
+ },
+ {
+  "id": "3.2-Rotating_Rasters_and_Age-Based_Masking_of_Raster_Data",
+  "number": "3.2",
+  "title": {
+   "en": "3.2: Rotating Rasters and Age-Based Masking of Raster Data",
+   "fa": "3.2: چرخاندن رسترها و ماسک‌گذاری داده‌های رستری بر اساس سن",
+   "ru": "3.2: Вращение растров и маскирование растровых данных по возрасту",
+   "zh": "3.2：旋转栅格与基于年龄的栅格数据掩膜"
+  },
+  "languages": [
+   "en",
+   "fa",
+   "ru",
+   "zh"
+  ],
+  "duration": 181.0,
+  "data": "https://github.com/Elnaz-Heidari24/gplates-tutorial-videos/releases/download/3.2-data/3.2-Data.zip"
+ }
+]
